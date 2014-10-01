@@ -1,5 +1,3 @@
-# Prerendered Maps
-
 ## Indar Pumpkin Map
 ![Indar Pumpkin Map](https://raw.githubusercontent.com/ief015/PS2-Mapper/master/out/pumpkin-indar.jpg)
 
