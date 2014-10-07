@@ -12,7 +12,7 @@ Fork this project and add your /location information to the list files, then mak
 
 **OR:**
 
-[PM me on Reddit](www.reddit.com/u/ief015) with the following details:
+PM me on Reddit (www.reddit.com/u/ief015) with the following details:
 
 - The continent where the pumpkin(s) is.
 - /location or /loc command information of where the pumpkin is. (Note: you need to be standing right where the pumpkin is)
