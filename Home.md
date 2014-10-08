@@ -12,7 +12,9 @@ Fork this project and add your /location information to the list files, then mak
 
 **OR:**
 
-Submit location information here on GitHub: https://github.com/ief015/PS2-Mapper/issues/1
+Submit location information on the GitHub issue tracker.
+
+https://github.com/ief015/PS2-Mapper/issues/1
 
 **OR:**
 
