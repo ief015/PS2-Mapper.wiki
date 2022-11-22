@@ -2,9 +2,7 @@
 
 If you're here looking to find the best way to find pumpkins/snowmen, just search near roads and you'll find some. These maps are based on old map data where bases that had once existed are no longer, and where major terrain updates have occured. The spawn points for pumpkin/snowmen have certainly moved since.
 
-
-
-
+--------
 
 Check out the [Prerendered Maps](https://github.com/ief015/PS2-Mapper/wiki/Prerendered-Maps) page for a bunch of useful high-res maps.
 
