@@ -10,7 +10,8 @@ Pumpkin Maps:
 - [Indar](https://raw.githubusercontent.com/ief015/PS2-Mapper/master/out/pumpkin-indar.jpg)
 - [Esamir](https://raw.githubusercontent.com/ief015/PS2-Mapper/master/out/pumpkin-esamir.jpg)
 - [Amerish](https://raw.githubusercontent.com/ief015/PS2-Mapper/master/out/pumpkin-amerish.jpg)
-- [Hossin](https://raw.githubusercontent.com/ief015/PS2-Mapper/master/out/pumpkin-hossin.jpg)
+- [Hossin](https://raw.githubusercontent.com/ief015/PS2-Mapper/master/out/pumpkin-hossin.jpg) (Map is accurate as of December 2023.)
+- Oshur (Look on the islands nearest the flotillas, in the water under bridges, and in the water in the general area around but not too near the Tridents.)
 
 **Found a pumpkin not on the map?**
 
